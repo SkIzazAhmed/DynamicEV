@@ -1,0 +1,51 @@
+{
+  "_note": "Mock corridor for simulation. Distances approximate; charger names, power, hours and reviews are invented placeholders, not real stations.",
+  "origin": "Bengaluru",
+  "destination": "Mangaluru",
+  "routes": [
+    {
+      "id": "nh75_shiradi",
+      "name": "NH75 via Hassan and Shiradi Ghat",
+      "segments": [
+        {"id": "S1", "from": "Bengaluru", "to": "Nelamangala", "from_km": 0, "to_km": 28, "speed_kmph": 35, "terrain_factor": 1.10, "traffic": {"base": "moderate", "peak": [[8, 11], [17, 21]], "peak_level": "heavy"}},
+        {"id": "S2", "from": "Nelamangala", "to": "Kunigal", "from_km": 28, "to_km": 70, "speed_kmph": 75, "terrain_factor": 1.00, "traffic": {"base": "low", "peak": [[8, 11], [17, 21]], "peak_level": "moderate"}},
+        {"id": "S3", "from": "Kunigal", "to": "Channarayapatna", "from_km": 70, "to_km": 145, "speed_kmph": 80, "terrain_factor": 1.00, "traffic": {"base": "low"}},
+        {"id": "S4", "from": "Channarayapatna", "to": "Hassan", "from_km": 145, "to_km": 185, "speed_kmph": 75, "terrain_factor": 1.00, "traffic": {"base": "low", "peak": [[17, 20]], "peak_level": "moderate"}},
+        {"id": "S5", "from": "Hassan", "to": "Sakleshpur", "from_km": 185, "to_km": 225, "speed_kmph": 60, "terrain_factor": 1.05, "traffic": {"base": "low"}},
+        {"id": "S6", "from": "Sakleshpur", "to": "Gundya", "from_km": 225, "to_km": 265, "speed_kmph": 30, "terrain_factor": 0.85, "traffic": {"base": "unknown"}},
+        {"id": "S7", "from": "Gundya", "to": "Uppinangady", "from_km": 265, "to_km": 300, "speed_kmph": 50, "terrain_factor": 0.95, "traffic": {"base": "moderate"}},
+        {"id": "S8", "from": "Uppinangady", "to": "BC Road", "from_km": 300, "to_km": 330, "speed_kmph": 55, "terrain_factor": 1.00, "traffic": {"base": "moderate"}},
+        {"id": "S9", "from": "BC Road", "to": "Mangaluru", "from_km": 330, "to_km": 352, "speed_kmph": 35, "terrain_factor": 1.05, "traffic": {"base": "moderate", "peak": [[8, 11], [17, 21]], "peak_level": "heavy"}}
+      ]
+    },
+    {
+      "id": "charmadi",
+      "name": "Via Hassan, Belur and Charmadi Ghat",
+      "segments": [
+        {"id": "S1", "from": "Bengaluru", "to": "Nelamangala", "from_km": 0, "to_km": 28, "speed_kmph": 35, "terrain_factor": 1.10, "traffic": {"base": "moderate", "peak": [[8, 11], [17, 21]], "peak_level": "heavy"}},
+        {"id": "S2", "from": "Nelamangala", "to": "Kunigal", "from_km": 28, "to_km": 70, "speed_kmph": 75, "terrain_factor": 1.00, "traffic": {"base": "low", "peak": [[8, 11], [17, 21]], "peak_level": "moderate"}},
+        {"id": "S3", "from": "Kunigal", "to": "Channarayapatna", "from_km": 70, "to_km": 145, "speed_kmph": 80, "terrain_factor": 1.00, "traffic": {"base": "low"}},
+        {"id": "S4", "from": "Channarayapatna", "to": "Hassan", "from_km": 145, "to_km": 185, "speed_kmph": 75, "terrain_factor": 1.00, "traffic": {"base": "low", "peak": [[17, 20]], "peak_level": "moderate"}},
+        {"id": "H5", "from": "Hassan", "to": "Belur", "from_km": 185, "to_km": 223, "speed_kmph": 60, "terrain_factor": 1.00, "traffic": {"base": "low"}},
+        {"id": "H6", "from": "Belur", "to": "Mudigere", "from_km": 223, "to_km": 270, "speed_kmph": 50, "terrain_factor": 1.05, "traffic": {"base": "low"}},
+        {"id": "H7", "from": "Mudigere", "to": "Ujire", "from_km": 270, "to_km": 310, "speed_kmph": 25, "terrain_factor": 0.85, "traffic": {"base": "unknown"}},
+        {"id": "H8", "from": "Ujire", "to": "BC Road", "from_km": 310, "to_km": 350, "speed_kmph": 50, "terrain_factor": 1.00, "traffic": {"base": "moderate"}},
+        {"id": "H9", "from": "BC Road", "to": "Mangaluru", "from_km": 350, "to_km": 372, "speed_kmph": 35, "terrain_factor": 1.05, "traffic": {"base": "moderate", "peak": [[8, 11], [17, 21]], "peak_level": "heavy"}}
+      ]
+    }
+  ],
+  "chargers": [
+    {"id": "C01", "name": "Nelamangala NH75 Fast Hub", "town": "Nelamangala", "route_km": {"nh75_shiradi": 28, "charmadi": 28}, "power_kw": 60, "hours": "24h", "place": {"lit": true, "food_late": true, "staffed": true, "remote": false}, "reviews": {"rating": 4.2, "count": 120, "recent_failures": 1}, "default_status": "available"},
+    {"id": "C02", "name": "Kunigal Highway Plaza", "town": "Kunigal", "route_km": {"nh75_shiradi": 70, "charmadi": 70}, "power_kw": 30, "hours": [6, 22], "place": {"lit": true, "food_late": false, "staffed": false, "remote": false}, "reviews": {"rating": 3.8, "count": 40, "recent_failures": 2}, "default_status": "available"},
+    {"id": "C03", "name": "Channarayapatna Dhaba Charger", "town": "Channarayapatna", "route_km": {"nh75_shiradi": 145, "charmadi": 145}, "power_kw": 60, "hours": "24h", "place": {"lit": true, "food_late": true, "staffed": false, "remote": false}, "reviews": {"rating": 4.0, "count": 65, "recent_failures": 1}, "default_status": "available"},
+    {"id": "C04", "name": "Hassan Bypass Supercharge", "town": "Hassan", "route_km": {"nh75_shiradi": 185, "charmadi": 185}, "power_kw": 120, "hours": "24h", "place": {"lit": true, "food_late": true, "staffed": true, "remote": false}, "reviews": {"rating": 4.5, "count": 210, "recent_failures": 0}, "default_status": "available"},
+    {"id": "C05", "name": "Sakleshpur Hill Stop", "town": "Sakleshpur", "route_km": {"nh75_shiradi": 225}, "power_kw": 30, "hours": [7, 21], "place": {"lit": true, "food_late": false, "staffed": false, "remote": false}, "reviews": {"rating": 3.6, "count": 18, "recent_failures": 3}, "default_status": "unknown"},
+    {"id": "C06", "name": "Gundya Ghat Base", "town": "Gundya", "route_km": {"nh75_shiradi": 265}, "power_kw": 25, "hours": "24h", "place": {"lit": false, "food_late": false, "staffed": false, "remote": true}, "reviews": {"rating": 3.2, "count": 6, "recent_failures": 4}, "default_status": "unknown"},
+    {"id": "C07", "name": "Uppinangady Junction Charger", "town": "Uppinangady", "route_km": {"nh75_shiradi": 300}, "power_kw": 60, "hours": "24h", "place": {"lit": true, "food_late": true, "staffed": false, "remote": false}, "reviews": {"rating": 4.1, "count": 55, "recent_failures": 1}, "default_status": "available"},
+    {"id": "C08", "name": "BC Road Service Point", "town": "BC Road", "route_km": {"nh75_shiradi": 330, "charmadi": 350}, "power_kw": 50, "hours": "24h", "place": {"lit": true, "food_late": false, "staffed": true, "remote": false}, "reviews": {"rating": 3.9, "count": 30, "recent_failures": 1}, "default_status": "available"},
+    {"id": "C09", "name": "Mangaluru City Charge", "town": "Mangaluru", "route_km": {"nh75_shiradi": 352, "charmadi": 372}, "power_kw": 120, "hours": "24h", "place": {"lit": true, "food_late": true, "staffed": true, "remote": false}, "reviews": {"rating": 4.4, "count": 300, "recent_failures": 0}, "default_status": "available"},
+    {"id": "C10", "name": "Belur Temple Town Charger", "town": "Belur", "route_km": {"charmadi": 223}, "power_kw": 50, "hours": [6, 22], "place": {"lit": true, "food_late": false, "staffed": false, "remote": false}, "reviews": {"rating": 4.0, "count": 25, "recent_failures": 1}, "default_status": "available"},
+    {"id": "C11", "name": "Mudigere Estate Charger", "town": "Mudigere", "route_km": {"charmadi": 270}, "power_kw": 30, "hours": "24h", "place": {"lit": false, "food_late": false, "staffed": false, "remote": true}, "reviews": {"rating": 3.5, "count": 9, "recent_failures": 2}, "default_status": "unknown"},
+    {"id": "C12", "name": "Ujire Town Charger", "town": "Ujire", "route_km": {"charmadi": 310}, "power_kw": 60, "hours": "24h", "place": {"lit": true, "food_late": false, "staffed": false, "remote": false}, "reviews": {"rating": 3.9, "count": 22, "recent_failures": 1}, "default_status": "available"}
+  ]
+}

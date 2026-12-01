@@ -1,0 +1,7 @@
+{"name": "Traffic turns heavy near Mangaluru",
+ "description": "BE 6 at 07:00 with 70%. At km 150 traffic on the last two segments turns heavy, raising the reserve the core applies and slowing the arrival.",
+ "inputs": {"car": "Mahindra BE 6", "battery_pct": 70, "depart_time": "2026-12-05T07:00", "mode": "fastest"},
+ "step_km": 25,
+ "events": [{"at_km": 150, "type": "traffic_change", "segment": "S8", "level": "heavy"},
+            {"at_km": 150, "type": "traffic_change", "segment": "S9", "level": "heavy"},
+            {"at_km": 150, "type": "traffic_change", "segment": "S6", "level": "heavy"}]}

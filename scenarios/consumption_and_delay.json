@@ -1,0 +1,6 @@
+{"name": "High consumption and a delay (BE 6)",
+ "description": "Mahindra BE 6 at 06:00 with 80%. Consumption rises 30% after km 60 (AC plus headwind) and a 45 minute delay hits at km 100. Arrival at the planned stop slips, so the agent re-plans the rest of the trip.",
+ "inputs": {"car": "Mahindra BE 6", "battery_pct": 80, "depart_time": "2026-12-05T06:00", "mode": "fastest"},
+ "step_km": 20,
+ "events": [{"at_km": 60, "type": "high_consumption", "factor": 1.3, "reason": "AC and headwind"},
+            {"at_km": 100, "type": "delay", "minutes": 45, "reason": "accident near Kunigal"}]}

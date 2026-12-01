@@ -1,0 +1,4 @@
+{"name": "Baseline: Nexon, morning, no incidents",
+ "description": "Tata Nexon EV leaves Bengaluru at 06:00 with 90%. Nothing goes wrong; the agent re-checks at every step and keeps the plan.",
+ "inputs": {"car": "Tata Nexon EV", "battery_pct": 90, "depart_time": "2026-12-05T06:00", "mode": "fastest"},
+ "step_km": 25, "events": []}

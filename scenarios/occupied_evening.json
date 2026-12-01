@@ -1,0 +1,6 @@
+{"name": "Evening departure, planned charger occupied",
+ "description": "Nexon leaves at 18:30. At km 140 the Hassan charger is occupied with a 35 minute queue, and later a ghat charger stops reporting status. Night-confidence scores matter here.",
+ "inputs": {"car": "Tata Nexon EV", "battery_pct": 90, "depart_time": "2026-12-05T18:30", "mode": "comfort"},
+ "step_km": 20,
+ "events": [{"at_km": 140, "type": "charger_occupied", "charger": "C04", "wait_min": 35},
+            {"at_km": 160, "type": "status_missing", "charger": "C07"}]}

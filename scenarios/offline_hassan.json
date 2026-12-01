@@ -1,0 +1,5 @@
+{"name": "Primary charger goes offline mid-drive",
+ "description": "Nexon at 06:00. At km 120 the planned Hassan charger reports offline. The agent proposes the prepared Plan B, then re-checks and re-plans if the backup leaves too little margin.",
+ "inputs": {"car": "Tata Nexon EV", "battery_pct": 90, "depart_time": "2026-12-05T06:00", "mode": "fastest"},
+ "step_km": 20,
+ "events": [{"at_km": 120, "type": "charger_offline", "charger": "C04"}]}

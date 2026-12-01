@@ -1,0 +1,21 @@
+{
+  "_note": "Approximate figures for simulation only. Highway consumption is a real-world estimate, not the ARAI figure.",
+  "cars": [
+    {
+      "id": "nexon_ev_lr",
+      "name": "Tata Nexon EV (Long Range)",
+      "aliases": ["nexon", "nexon ev", "tata nexon ev", "nexon ev lr", "tata nexon ev (long range)"],
+      "usable_kwh": 44.0,
+      "consumption_wh_per_km": 140,
+      "max_dc_kw": 60
+    },
+    {
+      "id": "mahindra_be6_79",
+      "name": "Mahindra BE 6 (79 kWh)",
+      "aliases": ["be6", "be 6", "mahindra be6", "mahindra be 6", "mahindra be 6 (79 kwh)"],
+      "usable_kwh": 76.0,
+      "consumption_wh_per_km": 160,
+      "max_dc_kw": 175
+    }
+  ]
+}
