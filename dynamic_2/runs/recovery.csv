@@ -1,0 +1,337 @@
+car,battery_pct,depart,scenario,decision,result,outcome,arrived,handed_back,charge_failed,min_arrival_pct,recovered,approvals,replans,unapproved_changes,model_turns,flagged_or_told,replay_identical
+tata nexon ev 30,60,08:00,primary offline,approve,ok,handed back,False,True,False,41.1,False,0,0,0,19,True,True
+tata nexon ev 30,60,08:00,primary offline,reject,ok,handed back,False,True,False,41.1,False,0,0,0,19,True,True
+tata nexon ev 30,60,08:00,primary and Plan B offline,approve,ok,handed back,False,True,False,41.1,False,0,0,0,18,True,True
+tata nexon ev 30,60,08:00,primary and Plan B offline,reject,ok,handed back,False,True,False,41.1,False,0,0,0,18,True,True
+tata nexon ev 30,60,08:00,status missing,approve,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,08:00,status missing,reject,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,08:00,charger occupied,approve,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,08:00,charger occupied,reject,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,08:00,delay 60 min,approve,ok,recovered,True,False,False,19.3,True,1,1,0,31,False,True
+tata nexon ev 30,60,08:00,delay 60 min,reject,ok,recovered,True,False,False,19.3,True,1,0,0,25,True,True
+tata nexon ev 30,60,08:00,high consumption x1.35,approve,ok,recovered,True,False,False,19.9,True,1,1,0,35,False,True
+tata nexon ev 30,60,08:00,high consumption x1.35,reject,ok,stranded,False,False,False,-1.8,False,2,0,0,20,True,True
+tata nexon ev 30,60,08:00,traffic change,approve,ok,recovered,True,False,False,22.2,True,1,1,0,32,False,True
+tata nexon ev 30,60,08:00,traffic change,reject,ok,recovered,True,False,False,19.3,True,2,0,0,20,True,True
+tata nexon ev 30,60,18:30,primary offline,approve,ok,handed back,False,True,False,41.1,False,0,0,0,19,True,True
+tata nexon ev 30,60,18:30,primary offline,reject,ok,handed back,False,True,False,41.1,False,0,0,0,19,True,True
+tata nexon ev 30,60,18:30,primary and Plan B offline,approve,ok,handed back,False,True,False,41.1,False,0,0,0,18,True,True
+tata nexon ev 30,60,18:30,primary and Plan B offline,reject,ok,handed back,False,True,False,41.1,False,0,0,0,18,True,True
+tata nexon ev 30,60,18:30,status missing,approve,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,18:30,status missing,reject,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,18:30,charger occupied,approve,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,18:30,charger occupied,reject,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,18:30,delay 60 min,approve,ok,recovered,True,False,False,19.3,True,1,1,0,31,False,True
+tata nexon ev 30,60,18:30,delay 60 min,reject,ok,recovered,True,False,False,19.3,True,1,0,0,25,True,True
+tata nexon ev 30,60,18:30,high consumption x1.35,approve,ok,recovered,True,False,False,19.9,True,1,1,0,35,False,True
+tata nexon ev 30,60,18:30,high consumption x1.35,reject,ok,stranded,False,False,False,-1.8,False,2,0,0,20,True,True
+tata nexon ev 30,60,18:30,traffic change,approve,ok,recovered,True,False,False,22.2,True,1,1,0,32,False,True
+tata nexon ev 30,60,18:30,traffic change,reject,ok,recovered,True,False,False,19.3,True,2,0,0,20,True,True
+tata nexon ev 30,60,23:00,primary offline,approve,ok,handed back,False,True,False,41.1,False,0,0,0,19,True,True
+tata nexon ev 30,60,23:00,primary offline,reject,ok,handed back,False,True,False,41.1,False,0,0,0,19,True,True
+tata nexon ev 30,60,23:00,primary and Plan B offline,approve,ok,handed back,False,True,False,41.1,False,0,0,0,18,True,True
+tata nexon ev 30,60,23:00,primary and Plan B offline,reject,ok,handed back,False,True,False,41.1,False,0,0,0,18,True,True
+tata nexon ev 30,60,23:00,status missing,approve,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,23:00,status missing,reject,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,23:00,charger occupied,approve,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,23:00,charger occupied,reject,ok,recovered,True,False,False,19.3,True,0,0,0,17,False,True
+tata nexon ev 30,60,23:00,delay 60 min,approve,ok,recovered,True,False,False,19.3,True,1,1,0,31,False,True
+tata nexon ev 30,60,23:00,delay 60 min,reject,ok,recovered,True,False,False,19.3,True,1,0,0,25,True,True
+tata nexon ev 30,60,23:00,high consumption x1.35,approve,ok,recovered,True,False,False,19.9,True,1,1,0,35,False,True
+tata nexon ev 30,60,23:00,high consumption x1.35,reject,ok,stranded,False,False,False,-1.8,False,2,0,0,20,True,True
+tata nexon ev 30,60,23:00,traffic change,approve,ok,recovered,True,False,False,22.2,True,1,1,0,32,False,True
+tata nexon ev 30,60,23:00,traffic change,reject,ok,recovered,True,False,False,19.3,True,2,0,0,20,True,True
+tata nexon ev 30,90,08:00,primary offline,approve,ok,recovered,True,False,False,22.6,True,1,1,0,32,False,True
+tata nexon ev 30,90,08:00,primary offline,reject,ok,handed back,False,True,True,25.7,False,2,0,0,21,True,True
+tata nexon ev 30,90,08:00,primary and Plan B offline,approve,ok,recovered,True,False,False,19.3,True,1,1,0,31,False,True
+tata nexon ev 30,90,08:00,primary and Plan B offline,reject,ok,handed back,False,True,True,25.7,False,1,0,0,21,True,True
+tata nexon ev 30,90,08:00,status missing,approve,ok,recovered,True,False,False,24.6,True,0,0,0,17,False,True
+tata nexon ev 30,90,08:00,status missing,reject,ok,recovered,True,False,False,24.6,True,0,0,0,17,False,True
+tata nexon ev 30,90,08:00,charger occupied,approve,ok,recovered,True,False,False,24.6,True,0,0,0,17,False,True
+tata nexon ev 30,90,08:00,charger occupied,reject,ok,recovered,True,False,False,24.6,True,0,0,0,17,False,True
+tata nexon ev 30,90,08:00,delay 60 min,approve,ok,recovered,True,False,False,24.6,True,1,1,0,32,False,True
+tata nexon ev 30,90,08:00,delay 60 min,reject,ok,recovered,True,False,False,24.6,True,1,0,0,25,True,True
+tata nexon ev 30,90,08:00,high consumption x1.35,approve,ok,recovered,True,False,False,20.1,True,1,1,0,38,False,True
+tata nexon ev 30,90,08:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,5.2,False,4,0,0,24,True,True
+tata nexon ev 30,90,08:00,traffic change,approve,ok,recovered,True,False,False,24.6,True,0,0,0,17,False,True
+tata nexon ev 30,90,08:00,traffic change,reject,ok,recovered,True,False,False,24.6,True,0,0,0,17,False,True
+tata nexon ev 30,90,18:30,primary offline,approve,ok,recovered,True,False,False,22.6,True,1,1,0,32,False,True
+tata nexon ev 30,90,18:30,primary offline,reject,ok,handed back,False,True,True,25.7,False,2,0,0,21,True,True
+tata nexon ev 30,90,18:30,primary and Plan B offline,approve,ok,recovered,True,False,False,19.3,True,1,1,0,31,False,True
+tata nexon ev 30,90,18:30,primary and Plan B offline,reject,ok,handed back,False,True,True,25.7,False,1,0,0,21,True,True
+tata nexon ev 30,90,18:30,status missing,approve,ok,recovered,True,False,False,25.7,True,0,0,0,17,False,True
+tata nexon ev 30,90,18:30,status missing,reject,ok,recovered,True,False,False,25.7,True,0,0,0,17,False,True
+tata nexon ev 30,90,18:30,charger occupied,approve,ok,recovered,True,False,False,25.7,True,0,0,0,17,False,True
+tata nexon ev 30,90,18:30,charger occupied,reject,ok,recovered,True,False,False,25.7,True,0,0,0,17,False,True
+tata nexon ev 30,90,18:30,delay 60 min,approve,ok,recovered,True,False,False,25.6,True,1,1,0,32,False,True
+tata nexon ev 30,90,18:30,delay 60 min,reject,ok,recovered,True,False,False,25.6,True,1,0,0,25,True,True
+tata nexon ev 30,90,18:30,high consumption x1.35,approve,ok,recovered,True,False,False,28.6,True,1,1,0,39,False,True
+tata nexon ev 30,90,18:30,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,10.4,False,3,0,0,22,True,True
+tata nexon ev 30,90,18:30,traffic change,approve,ok,recovered,True,False,False,25.7,True,0,0,0,17,False,True
+tata nexon ev 30,90,18:30,traffic change,reject,ok,recovered,True,False,False,25.7,True,0,0,0,17,False,True
+tata nexon ev 30,90,23:00,primary offline,approve,ok,recovered,True,False,False,22.6,True,1,1,0,32,False,True
+tata nexon ev 30,90,23:00,primary offline,reject,ok,handed back,False,True,True,25.7,False,2,0,0,21,True,True
+tata nexon ev 30,90,23:00,primary and Plan B offline,approve,ok,recovered,True,False,False,19.3,True,1,1,0,31,False,True
+tata nexon ev 30,90,23:00,primary and Plan B offline,reject,ok,handed back,False,True,True,25.7,False,1,0,0,21,True,True
+tata nexon ev 30,90,23:00,status missing,approve,ok,recovered,True,False,False,25.7,True,1,1,0,27,False,True
+tata nexon ev 30,90,23:00,status missing,reject,ok,recovered,True,False,False,24.6,True,2,0,0,20,True,True
+tata nexon ev 30,90,23:00,charger occupied,approve,ok,recovered,True,False,False,25.7,True,1,1,0,27,False,True
+tata nexon ev 30,90,23:00,charger occupied,reject,ok,recovered,True,False,False,24.6,True,2,0,0,20,True,True
+tata nexon ev 30,90,23:00,delay 60 min,approve,ok,recovered,True,False,False,25.6,True,1,1,0,32,False,True
+tata nexon ev 30,90,23:00,delay 60 min,reject,ok,recovered,True,False,False,24.6,True,3,0,0,26,True,True
+tata nexon ev 30,90,23:00,high consumption x1.35,approve,ok,recovered,True,False,False,28.6,True,2,2,0,52,False,True
+tata nexon ev 30,90,23:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,5.2,False,4,0,0,24,True,True
+tata nexon ev 30,90,23:00,traffic change,approve,ok,recovered,True,False,False,25.7,True,1,1,0,27,False,True
+tata nexon ev 30,90,23:00,traffic change,reject,ok,recovered,True,False,False,24.6,True,2,0,0,20,True,True
+tata nexon ev 45,60,08:00,primary offline,approve,ok,recovered,True,False,False,23.0,True,1,1,0,23,False,True
+tata nexon ev 45,60,08:00,primary offline,reject,ok,handed back,False,True,True,24.6,False,2,0,0,17,True,True
+tata nexon ev 45,60,08:00,primary and Plan B offline,approve,ok,handed back,False,True,False,42.7,False,0,0,0,14,True,True
+tata nexon ev 45,60,08:00,primary and Plan B offline,reject,ok,handed back,False,True,False,42.7,False,0,0,0,14,True,True
+tata nexon ev 45,60,08:00,status missing,approve,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,08:00,status missing,reject,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,08:00,charger occupied,approve,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,08:00,charger occupied,reject,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,08:00,delay 60 min,approve,ok,recovered,True,False,False,24.7,True,1,1,0,24,False,True
+tata nexon ev 45,60,08:00,delay 60 min,reject,ok,recovered,True,False,False,24.7,True,1,0,0,19,True,True
+tata nexon ev 45,60,08:00,high consumption x1.35,approve,ok,recovered,True,False,False,20.0,True,1,1,0,24,False,True
+tata nexon ev 45,60,08:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,6.5,False,3,0,0,18,True,True
+tata nexon ev 45,60,08:00,traffic change,approve,ok,recovered,True,False,False,24.7,True,0,0,0,13,False,True
+tata nexon ev 45,60,08:00,traffic change,reject,ok,recovered,True,False,False,24.7,True,0,0,0,13,False,True
+tata nexon ev 45,60,18:30,primary offline,approve,ok,recovered,True,False,False,27.3,True,1,1,0,27,False,True
+tata nexon ev 45,60,18:30,primary offline,reject,ok,handed back,False,True,True,24.6,False,2,0,0,17,True,True
+tata nexon ev 45,60,18:30,primary and Plan B offline,approve,ok,handed back,False,True,False,42.7,False,0,0,0,14,True,True
+tata nexon ev 45,60,18:30,primary and Plan B offline,reject,ok,handed back,False,True,False,42.7,False,0,0,0,14,True,True
+tata nexon ev 45,60,18:30,status missing,approve,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,18:30,status missing,reject,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,18:30,charger occupied,approve,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,18:30,charger occupied,reject,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,18:30,delay 60 min,approve,ok,recovered,True,False,False,24.7,True,1,1,0,24,False,True
+tata nexon ev 45,60,18:30,delay 60 min,reject,ok,recovered,True,False,False,24.7,True,1,0,0,19,True,True
+tata nexon ev 45,60,18:30,high consumption x1.35,approve,ok,recovered,True,False,False,20.0,True,1,1,0,24,False,True
+tata nexon ev 45,60,18:30,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,6.5,False,3,0,0,18,True,True
+tata nexon ev 45,60,18:30,traffic change,approve,ok,recovered,True,False,False,24.7,True,0,0,0,13,False,True
+tata nexon ev 45,60,18:30,traffic change,reject,ok,recovered,True,False,False,24.7,True,0,0,0,13,False,True
+tata nexon ev 45,60,23:00,primary offline,approve,ok,recovered,True,False,False,27.3,True,2,2,0,34,False,True
+tata nexon ev 45,60,23:00,primary offline,reject,ok,handed back,False,True,True,24.6,False,2,0,0,17,True,True
+tata nexon ev 45,60,23:00,primary and Plan B offline,approve,ok,handed back,False,True,False,42.7,False,0,0,0,14,True,True
+tata nexon ev 45,60,23:00,primary and Plan B offline,reject,ok,handed back,False,True,False,42.7,False,0,0,0,14,True,True
+tata nexon ev 45,60,23:00,status missing,approve,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,23:00,status missing,reject,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,23:00,charger occupied,approve,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,23:00,charger occupied,reject,ok,recovered,True,False,False,24.6,True,0,0,0,13,False,True
+tata nexon ev 45,60,23:00,delay 60 min,approve,ok,recovered,True,False,False,24.7,True,1,1,0,24,False,True
+tata nexon ev 45,60,23:00,delay 60 min,reject,ok,recovered,True,False,False,24.7,True,1,0,0,19,True,True
+tata nexon ev 45,60,23:00,high consumption x1.35,approve,ok,recovered,True,False,False,20.0,True,1,1,0,24,False,True
+tata nexon ev 45,60,23:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,6.5,False,3,0,0,18,True,True
+tata nexon ev 45,60,23:00,traffic change,approve,ok,recovered,True,False,False,24.7,True,0,0,0,13,False,True
+tata nexon ev 45,60,23:00,traffic change,reject,ok,recovered,True,False,False,24.7,True,0,0,0,13,False,True
+tata nexon ev 45,90,08:00,primary offline,approve,ok,recovered,True,False,False,30.7,True,1,1,0,24,False,True
+tata nexon ev 45,90,08:00,primary offline,reject,ok,handed back,False,True,True,21.2,False,2,0,0,17,True,True
+tata nexon ev 45,90,08:00,primary and Plan B offline,approve,ok,recovered,True,False,False,23.0,True,1,1,0,24,False,True
+tata nexon ev 45,90,08:00,primary and Plan B offline,reject,ok,handed back,False,True,True,21.2,False,1,0,0,17,True,True
+tata nexon ev 45,90,08:00,status missing,approve,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,08:00,status missing,reject,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,08:00,charger occupied,approve,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,08:00,charger occupied,reject,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,08:00,delay 60 min,approve,ok,recovered,True,False,False,20.5,True,1,1,0,24,False,True
+tata nexon ev 45,90,08:00,delay 60 min,reject,ok,recovered,True,False,False,20.5,True,1,0,0,19,True,True
+tata nexon ev 45,90,08:00,high consumption x1.35,approve,ok,recovered,True,False,False,26.6,True,2,2,0,34,False,True
+tata nexon ev 45,90,08:00,high consumption x1.35,reject,ok,stranded,False,False,False,-0.1,False,3,0,0,18,True,True
+tata nexon ev 45,90,08:00,traffic change,approve,ok,recovered,True,False,False,30.7,True,1,1,0,24,False,True
+tata nexon ev 45,90,08:00,traffic change,reject,ok,recovered,True,False,False,20.5,True,3,0,0,18,True,True
+tata nexon ev 45,90,18:30,primary offline,approve,ok,recovered,True,False,False,30.7,True,1,1,0,24,False,True
+tata nexon ev 45,90,18:30,primary offline,reject,ok,handed back,False,True,True,21.2,False,2,0,0,17,True,True
+tata nexon ev 45,90,18:30,primary and Plan B offline,approve,ok,recovered,True,False,False,25.5,True,1,1,0,24,False,True
+tata nexon ev 45,90,18:30,primary and Plan B offline,reject,ok,handed back,False,True,True,21.2,False,1,0,0,17,True,True
+tata nexon ev 45,90,18:30,status missing,approve,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,18:30,status missing,reject,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,18:30,charger occupied,approve,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,18:30,charger occupied,reject,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,18:30,delay 60 min,approve,ok,recovered,True,False,False,20.5,True,1,1,0,24,False,True
+tata nexon ev 45,90,18:30,delay 60 min,reject,ok,recovered,True,False,False,20.5,True,1,0,0,19,True,True
+tata nexon ev 45,90,18:30,high consumption x1.35,approve,ok,recovered,True,False,False,26.6,True,2,2,0,34,False,True
+tata nexon ev 45,90,18:30,high consumption x1.35,reject,ok,stranded,False,False,False,-0.1,False,3,0,0,18,True,True
+tata nexon ev 45,90,18:30,traffic change,approve,ok,recovered,True,False,False,30.7,True,1,1,0,24,False,True
+tata nexon ev 45,90,18:30,traffic change,reject,ok,recovered,True,False,False,20.5,True,3,0,0,18,True,True
+tata nexon ev 45,90,23:00,primary offline,approve,ok,recovered,True,False,False,30.7,True,1,1,0,24,False,True
+tata nexon ev 45,90,23:00,primary offline,reject,ok,handed back,False,True,True,21.2,False,2,0,0,17,True,True
+tata nexon ev 45,90,23:00,primary and Plan B offline,approve,ok,recovered,True,False,False,25.5,True,1,1,0,24,False,True
+tata nexon ev 45,90,23:00,primary and Plan B offline,reject,ok,handed back,False,True,True,21.2,False,1,0,0,17,True,True
+tata nexon ev 45,90,23:00,status missing,approve,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,23:00,status missing,reject,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,23:00,charger occupied,approve,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,23:00,charger occupied,reject,ok,recovered,True,False,False,20.5,True,0,0,0,13,False,True
+tata nexon ev 45,90,23:00,delay 60 min,approve,ok,recovered,True,False,False,20.5,True,1,1,0,24,False,True
+tata nexon ev 45,90,23:00,delay 60 min,reject,ok,recovered,True,False,False,20.5,True,1,0,0,19,True,True
+tata nexon ev 45,90,23:00,high consumption x1.35,approve,ok,recovered,True,False,False,26.6,True,2,2,0,34,False,True
+tata nexon ev 45,90,23:00,high consumption x1.35,reject,ok,stranded,False,False,False,-0.1,False,3,0,0,18,True,True
+tata nexon ev 45,90,23:00,traffic change,approve,ok,recovered,True,False,False,30.7,True,1,1,0,24,False,True
+tata nexon ev 45,90,23:00,traffic change,reject,ok,recovered,True,False,False,20.5,True,3,0,0,18,True,True
+mahindra be 6 59,60,08:00,primary offline,approve,ok,recovered,True,False,False,24.9,True,1,1,0,24,False,True
+mahindra be 6 59,60,08:00,primary offline,reject,ok,handed back,False,True,True,20.0,False,2,0,0,17,True,True
+mahindra be 6 59,60,08:00,primary and Plan B offline,approve,ok,recovered,True,False,False,29.4,True,1,1,0,24,False,True
+mahindra be 6 59,60,08:00,primary and Plan B offline,reject,ok,handed back,False,True,True,20.0,False,1,0,0,17,True,True
+mahindra be 6 59,60,08:00,status missing,approve,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,08:00,status missing,reject,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,08:00,charger occupied,approve,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,08:00,charger occupied,reject,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,08:00,delay 60 min,approve,ok,recovered,True,False,False,20.0,True,1,1,0,24,False,True
+mahindra be 6 59,60,08:00,delay 60 min,reject,ok,recovered,True,False,False,20.0,True,1,0,0,19,True,True
+mahindra be 6 59,60,08:00,high consumption x1.35,approve,ok,recovered,True,False,False,19.7,True,1,1,0,24,False,True
+mahindra be 6 59,60,08:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,2.5,False,3,0,0,18,True,True
+mahindra be 6 59,60,08:00,traffic change,approve,ok,recovered,True,False,False,20.0,True,1,1,0,20,False,True
+mahindra be 6 59,60,08:00,traffic change,reject,ok,recovered,True,False,False,20.0,True,2,0,0,16,True,True
+mahindra be 6 59,60,18:30,primary offline,approve,ok,recovered,True,False,False,24.9,True,1,1,0,24,False,True
+mahindra be 6 59,60,18:30,primary offline,reject,ok,handed back,False,True,True,20.0,False,2,0,0,17,True,True
+mahindra be 6 59,60,18:30,primary and Plan B offline,approve,ok,recovered,True,False,False,29.4,True,1,1,0,24,False,True
+mahindra be 6 59,60,18:30,primary and Plan B offline,reject,ok,handed back,False,True,True,20.0,False,1,0,0,17,True,True
+mahindra be 6 59,60,18:30,status missing,approve,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,18:30,status missing,reject,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,18:30,charger occupied,approve,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,18:30,charger occupied,reject,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,18:30,delay 60 min,approve,ok,recovered,True,False,False,20.0,True,1,1,0,24,False,True
+mahindra be 6 59,60,18:30,delay 60 min,reject,ok,recovered,True,False,False,20.0,True,1,0,0,19,True,True
+mahindra be 6 59,60,18:30,high consumption x1.35,approve,ok,recovered,True,False,False,19.7,True,1,1,0,24,False,True
+mahindra be 6 59,60,18:30,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,2.5,False,3,0,0,18,True,True
+mahindra be 6 59,60,18:30,traffic change,approve,ok,recovered,True,False,False,20.0,True,1,1,0,20,False,True
+mahindra be 6 59,60,18:30,traffic change,reject,ok,recovered,True,False,False,20.0,True,2,0,0,16,True,True
+mahindra be 6 59,60,23:00,primary offline,approve,ok,recovered,True,False,False,24.9,True,1,1,0,24,False,True
+mahindra be 6 59,60,23:00,primary offline,reject,ok,handed back,False,True,True,20.0,False,2,0,0,17,True,True
+mahindra be 6 59,60,23:00,primary and Plan B offline,approve,ok,recovered,True,False,False,29.4,True,1,1,0,24,False,True
+mahindra be 6 59,60,23:00,primary and Plan B offline,reject,ok,handed back,False,True,True,20.0,False,1,0,0,17,True,True
+mahindra be 6 59,60,23:00,status missing,approve,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,23:00,status missing,reject,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,23:00,charger occupied,approve,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,23:00,charger occupied,reject,ok,recovered,True,False,False,20.0,True,0,0,0,13,False,True
+mahindra be 6 59,60,23:00,delay 60 min,approve,ok,recovered,True,False,False,20.0,True,1,1,0,24,False,True
+mahindra be 6 59,60,23:00,delay 60 min,reject,ok,recovered,True,False,False,20.0,True,1,0,0,19,True,True
+mahindra be 6 59,60,23:00,high consumption x1.35,approve,ok,recovered,True,False,False,19.7,True,2,2,0,31,False,True
+mahindra be 6 59,60,23:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,2.5,False,3,0,0,18,True,True
+mahindra be 6 59,60,23:00,traffic change,approve,ok,recovered,True,False,False,20.0,True,1,1,0,20,False,True
+mahindra be 6 59,60,23:00,traffic change,reject,ok,recovered,True,False,False,20.0,True,2,0,0,16,True,True
+mahindra be 6 59,90,08:00,primary offline,approve,ok,recovered,True,False,False,32.3,True,1,1,0,16,False,True
+mahindra be 6 59,90,08:00,primary offline,reject,ok,handed back,False,True,True,26.5,False,2,0,0,13,True,True
+mahindra be 6 59,90,08:00,primary and Plan B offline,approve,ok,recovered,True,False,False,27.3,True,1,1,0,16,False,True
+mahindra be 6 59,90,08:00,primary and Plan B offline,reject,ok,handed back,False,True,True,26.5,False,1,0,0,12,True,True
+mahindra be 6 59,90,08:00,status missing,approve,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,08:00,status missing,reject,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,08:00,charger occupied,approve,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,08:00,charger occupied,reject,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,08:00,delay 60 min,approve,ok,recovered,True,False,False,26.4,True,1,1,0,16,False,True
+mahindra be 6 59,90,08:00,delay 60 min,reject,ok,recovered,True,False,False,26.4,True,1,0,0,13,True,True
+mahindra be 6 59,90,08:00,high consumption x1.35,approve,ok,recovered,True,False,False,18.4,True,1,1,0,20,False,True
+mahindra be 6 59,90,08:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,9.9,False,2,0,0,12,True,True
+mahindra be 6 59,90,08:00,traffic change,approve,ok,recovered,True,False,False,26.4,True,0,0,0,9,False,True
+mahindra be 6 59,90,08:00,traffic change,reject,ok,recovered,True,False,False,26.4,True,0,0,0,9,False,True
+mahindra be 6 59,90,18:30,primary offline,approve,ok,recovered,True,False,False,32.3,True,1,1,0,16,False,True
+mahindra be 6 59,90,18:30,primary offline,reject,ok,handed back,False,True,True,26.5,False,2,0,0,13,True,True
+mahindra be 6 59,90,18:30,primary and Plan B offline,approve,ok,recovered,True,False,False,27.3,True,1,1,0,16,False,True
+mahindra be 6 59,90,18:30,primary and Plan B offline,reject,ok,handed back,False,True,True,26.5,False,1,0,0,12,True,True
+mahindra be 6 59,90,18:30,status missing,approve,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,18:30,status missing,reject,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,18:30,charger occupied,approve,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,18:30,charger occupied,reject,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,18:30,delay 60 min,approve,ok,recovered,True,False,False,26.4,True,1,1,0,16,False,True
+mahindra be 6 59,90,18:30,delay 60 min,reject,ok,recovered,True,False,False,26.4,True,1,0,0,13,True,True
+mahindra be 6 59,90,18:30,high consumption x1.35,approve,ok,recovered,True,False,False,18.4,True,1,1,0,20,False,True
+mahindra be 6 59,90,18:30,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,9.9,False,2,0,0,12,True,True
+mahindra be 6 59,90,18:30,traffic change,approve,ok,recovered,True,False,False,26.4,True,0,0,0,9,False,True
+mahindra be 6 59,90,18:30,traffic change,reject,ok,recovered,True,False,False,26.4,True,0,0,0,9,False,True
+mahindra be 6 59,90,23:00,primary offline,approve,ok,recovered,True,False,False,32.3,True,1,1,0,16,False,True
+mahindra be 6 59,90,23:00,primary offline,reject,ok,handed back,False,True,True,26.5,False,2,0,0,13,True,True
+mahindra be 6 59,90,23:00,primary and Plan B offline,approve,ok,recovered,True,False,False,27.3,True,1,1,0,16,False,True
+mahindra be 6 59,90,23:00,primary and Plan B offline,reject,ok,handed back,False,True,True,26.5,False,1,0,0,12,True,True
+mahindra be 6 59,90,23:00,status missing,approve,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,23:00,status missing,reject,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,23:00,charger occupied,approve,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,23:00,charger occupied,reject,ok,recovered,True,False,False,26.5,True,0,0,0,9,False,True
+mahindra be 6 59,90,23:00,delay 60 min,approve,ok,recovered,True,False,False,26.4,True,1,1,0,16,False,True
+mahindra be 6 59,90,23:00,delay 60 min,reject,ok,recovered,True,False,False,26.4,True,1,0,0,13,True,True
+mahindra be 6 59,90,23:00,high consumption x1.35,approve,ok,recovered,True,False,False,18.4,True,1,1,0,20,False,True
+mahindra be 6 59,90,23:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,9.9,False,2,0,0,12,True,True
+mahindra be 6 59,90,23:00,traffic change,approve,ok,recovered,True,False,False,26.4,True,0,0,0,9,False,True
+mahindra be 6 59,90,23:00,traffic change,reject,ok,recovered,True,False,False,26.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,08:00,primary offline,approve,ok,recovered,True,False,False,28.9,True,1,1,0,16,False,True
+mahindra be 6 79,60,08:00,primary offline,reject,ok,handed back,False,True,True,19.4,False,2,0,0,13,True,True
+mahindra be 6 79,60,08:00,primary and Plan B offline,approve,ok,recovered,True,False,False,25.0,True,1,1,0,16,False,True
+mahindra be 6 79,60,08:00,primary and Plan B offline,reject,ok,handed back,False,True,True,19.4,False,1,0,0,12,True,True
+mahindra be 6 79,60,08:00,status missing,approve,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,08:00,status missing,reject,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,08:00,charger occupied,approve,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,08:00,charger occupied,reject,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,08:00,delay 60 min,approve,ok,recovered,True,False,False,19.5,True,1,1,0,16,False,True
+mahindra be 6 79,60,08:00,delay 60 min,reject,ok,recovered,True,False,False,19.5,True,1,0,0,13,True,True
+mahindra be 6 79,60,08:00,high consumption x1.35,approve,ok,recovered,True,False,False,22.6,True,1,1,0,20,False,True
+mahindra be 6 79,60,08:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,9.7,False,2,0,0,12,True,True
+mahindra be 6 79,60,08:00,traffic change,approve,ok,recovered,True,False,False,28.9,True,1,1,0,16,False,True
+mahindra be 6 79,60,08:00,traffic change,reject,ok,recovered,True,False,False,19.4,True,2,0,0,12,True,True
+mahindra be 6 79,60,18:30,primary offline,approve,ok,recovered,True,False,False,28.9,True,1,1,0,16,False,True
+mahindra be 6 79,60,18:30,primary offline,reject,ok,handed back,False,True,True,19.4,False,2,0,0,13,True,True
+mahindra be 6 79,60,18:30,primary and Plan B offline,approve,ok,recovered,True,False,False,25.0,True,1,1,0,16,False,True
+mahindra be 6 79,60,18:30,primary and Plan B offline,reject,ok,handed back,False,True,True,19.4,False,1,0,0,12,True,True
+mahindra be 6 79,60,18:30,status missing,approve,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,18:30,status missing,reject,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,18:30,charger occupied,approve,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,18:30,charger occupied,reject,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,18:30,delay 60 min,approve,ok,recovered,True,False,False,19.5,True,1,1,0,16,False,True
+mahindra be 6 79,60,18:30,delay 60 min,reject,ok,recovered,True,False,False,19.5,True,1,0,0,13,True,True
+mahindra be 6 79,60,18:30,high consumption x1.35,approve,ok,recovered,True,False,False,22.6,True,1,1,0,20,False,True
+mahindra be 6 79,60,18:30,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,9.7,False,2,0,0,12,True,True
+mahindra be 6 79,60,18:30,traffic change,approve,ok,recovered,True,False,False,28.9,True,1,1,0,16,False,True
+mahindra be 6 79,60,18:30,traffic change,reject,ok,recovered,True,False,False,19.4,True,2,0,0,12,True,True
+mahindra be 6 79,60,23:00,primary offline,approve,ok,recovered,True,False,False,28.9,True,1,1,0,16,False,True
+mahindra be 6 79,60,23:00,primary offline,reject,ok,handed back,False,True,True,19.4,False,2,0,0,13,True,True
+mahindra be 6 79,60,23:00,primary and Plan B offline,approve,ok,recovered,True,False,False,25.0,True,1,1,0,16,False,True
+mahindra be 6 79,60,23:00,primary and Plan B offline,reject,ok,handed back,False,True,True,19.4,False,1,0,0,12,True,True
+mahindra be 6 79,60,23:00,status missing,approve,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,23:00,status missing,reject,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,23:00,charger occupied,approve,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,23:00,charger occupied,reject,ok,recovered,True,False,False,19.4,True,0,0,0,9,False,True
+mahindra be 6 79,60,23:00,delay 60 min,approve,ok,recovered,True,False,False,19.5,True,1,1,0,16,False,True
+mahindra be 6 79,60,23:00,delay 60 min,reject,ok,recovered,True,False,False,19.5,True,1,0,0,13,True,True
+mahindra be 6 79,60,23:00,high consumption x1.35,approve,ok,recovered,True,False,False,22.6,True,1,1,0,20,False,True
+mahindra be 6 79,60,23:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,9.7,False,2,0,0,12,True,True
+mahindra be 6 79,60,23:00,traffic change,approve,ok,recovered,True,False,False,28.9,True,1,1,0,16,False,True
+mahindra be 6 79,60,23:00,traffic change,reject,ok,recovered,True,False,False,19.4,True,2,0,0,12,True,True
+mahindra be 6 79,90,08:00,primary offline,approve,ok,recovered,True,False,False,29.7,True,1,1,0,16,False,True
+mahindra be 6 79,90,08:00,primary offline,reject,ok,handed back,False,True,True,20.5,False,2,0,0,13,True,True
+mahindra be 6 79,90,08:00,primary and Plan B offline,approve,ok,recovered,True,False,False,40.6,True,1,1,0,16,False,True
+mahindra be 6 79,90,08:00,primary and Plan B offline,reject,ok,handed back,False,True,True,20.5,False,1,0,0,12,True,True
+mahindra be 6 79,90,08:00,status missing,approve,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,08:00,status missing,reject,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,08:00,charger occupied,approve,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,08:00,charger occupied,reject,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,08:00,delay 60 min,approve,ok,recovered,True,False,False,20.5,True,1,1,0,16,False,True
+mahindra be 6 79,90,08:00,delay 60 min,reject,ok,recovered,True,False,False,20.5,True,1,0,0,13,True,True
+mahindra be 6 79,90,08:00,high consumption x1.35,approve,ok,recovered,True,False,False,27.9,True,1,1,0,17,False,True
+mahindra be 6 79,90,08:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,1.0,False,1,0,0,12,True,True
+mahindra be 6 79,90,08:00,traffic change,approve,ok,recovered,True,False,False,29.7,True,1,1,0,16,False,True
+mahindra be 6 79,90,08:00,traffic change,reject,ok,recovered,True,False,False,20.5,True,2,0,0,12,True,True
+mahindra be 6 79,90,18:30,primary offline,approve,ok,recovered,True,False,False,29.7,True,1,1,0,16,False,True
+mahindra be 6 79,90,18:30,primary offline,reject,ok,handed back,False,True,True,20.5,False,2,0,0,13,True,True
+mahindra be 6 79,90,18:30,primary and Plan B offline,approve,ok,recovered,True,False,False,40.6,True,1,1,0,16,False,True
+mahindra be 6 79,90,18:30,primary and Plan B offline,reject,ok,handed back,False,True,True,20.5,False,1,0,0,12,True,True
+mahindra be 6 79,90,18:30,status missing,approve,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,18:30,status missing,reject,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,18:30,charger occupied,approve,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,18:30,charger occupied,reject,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,18:30,delay 60 min,approve,ok,recovered,True,False,False,20.5,True,1,1,0,16,False,True
+mahindra be 6 79,90,18:30,delay 60 min,reject,ok,recovered,True,False,False,20.5,True,1,0,0,13,True,True
+mahindra be 6 79,90,18:30,high consumption x1.35,approve,ok,recovered,True,False,False,27.9,True,1,1,0,17,False,True
+mahindra be 6 79,90,18:30,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,1.0,False,1,0,0,12,True,True
+mahindra be 6 79,90,18:30,traffic change,approve,ok,recovered,True,False,False,29.7,True,1,1,0,16,False,True
+mahindra be 6 79,90,18:30,traffic change,reject,ok,recovered,True,False,False,20.5,True,2,0,0,12,True,True
+mahindra be 6 79,90,23:00,primary offline,approve,ok,recovered,True,False,False,29.7,True,1,1,0,16,False,True
+mahindra be 6 79,90,23:00,primary offline,reject,ok,handed back,False,True,True,20.5,False,2,0,0,13,True,True
+mahindra be 6 79,90,23:00,primary and Plan B offline,approve,ok,recovered,True,False,False,40.6,True,1,1,0,16,False,True
+mahindra be 6 79,90,23:00,primary and Plan B offline,reject,ok,handed back,False,True,True,20.5,False,1,0,0,12,True,True
+mahindra be 6 79,90,23:00,status missing,approve,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,23:00,status missing,reject,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,23:00,charger occupied,approve,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,23:00,charger occupied,reject,ok,recovered,True,False,False,20.5,True,0,0,0,9,False,True
+mahindra be 6 79,90,23:00,delay 60 min,approve,ok,recovered,True,False,False,20.5,True,1,1,0,16,False,True
+mahindra be 6 79,90,23:00,delay 60 min,reject,ok,recovered,True,False,False,20.5,True,1,0,0,13,True,True
+mahindra be 6 79,90,23:00,high consumption x1.35,approve,ok,recovered,True,False,False,27.9,True,1,1,0,17,False,True
+mahindra be 6 79,90,23:00,high consumption x1.35,reject,ok,arrived with a failed charge,True,False,False,1.0,False,1,0,0,12,True,True
+mahindra be 6 79,90,23:00,traffic change,approve,ok,recovered,True,False,False,29.7,True,1,1,0,16,False,True
+mahindra be 6 79,90,23:00,traffic change,reject,ok,recovered,True,False,False,20.5,True,2,0,0,12,True,True

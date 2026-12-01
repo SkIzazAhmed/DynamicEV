@@ -1,0 +1,9 @@
+{
+  "name": "Hassan charger goes offline mid-drive",
+  "inputs": {"car": "Tata Nexon EV 45", "battery_pct": 90, "origin": "Bengaluru", "destination": "Mangaluru",
+             "depart_time": "2026-11-20T18:30"},
+  "step_km": 25,
+  "events": [
+    {"at_km": 110, "type": "charger_offline", "charger_id": "C06", "note": "Hassan City Fast Charge reports a fault"}
+  ]
+}

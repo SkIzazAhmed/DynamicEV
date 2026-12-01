@@ -1,0 +1,3240 @@
+{
+ "inputs": {
+  "car": "Tata Nexon EV 45",
+  "battery_pct": 90,
+  "origin": "Bengaluru",
+  "destination": "Mangaluru",
+  "depart_time": "2026-11-20T18:30"
+ },
+ "log": [
+  {
+   "step": 1,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "get_vehicle",
+     "args": {
+      "car": "Tata Nexon EV 45"
+     }
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "kind": "core",
+   "name": "vehicle_spec",
+   "result": {
+    "ok": true,
+    "data": {
+     "car_id": "tata nexon ev 45",
+     "model": "Tata Nexon EV",
+     "variant": "45 kWh",
+     "usable_kwh": 42.0,
+     "km_per_kwh": 6.5,
+     "dc_kw": 60
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 3,
+   "kind": "tool",
+   "name": "get_vehicle",
+   "args": {
+    "car": "Tata Nexon EV 45"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "car_id": "tata nexon ev 45",
+     "model": "Tata Nexon EV",
+     "variant": "45 kWh",
+     "usable_kwh": 42.0,
+     "km_per_kwh": 6.5,
+     "dc_kw": 60
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 4,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "get_route",
+     "args": {
+      "origin": "Bengaluru",
+      "destination": "Mangaluru",
+      "depart_time": "2026-11-20T18:30"
+     }
+    }
+   ]
+  },
+  {
+   "step": 5,
+   "kind": "core",
+   "name": "routing",
+   "result": {
+    "ok": true,
+    "data": {
+     "route_id": "blr-mlr-nh75",
+     "option": "NH75 via Hassan and Shiradi Ghat",
+     "distance_km": 352,
+     "depart_time": "2026-11-20T18:30:00",
+     "legs": [
+      {
+       "from": "Bengaluru",
+       "to": "Kunigal",
+       "start_km": 0,
+       "end_km": 70,
+       "distance_km": 70,
+       "drive_min": 60,
+       "consumption_factor": 1.0,
+       "traffic_level": 0.8
+      },
+      {
+       "from": "Kunigal",
+       "to": "Hassan",
+       "start_km": 70,
+       "end_km": 180,
+       "distance_km": 110,
+       "drive_min": 82,
+       "consumption_factor": 1.05,
+       "traffic_level": 0.2
+      },
+      {
+       "from": "Hassan",
+       "to": "Sakleshpur",
+       "start_km": 180,
+       "end_km": 220,
+       "distance_km": 40,
+       "drive_min": 40,
+       "consumption_factor": 1.0,
+       "traffic_level": 0.2
+      },
+      {
+       "from": "Sakleshpur",
+       "to": "Uppinangady",
+       "start_km": 220,
+       "end_km": 295,
+       "distance_km": 75,
+       "drive_min": 112,
+       "consumption_factor": 1.25,
+       "traffic_level": null
+      },
+      {
+       "from": "Uppinangady",
+       "to": "Mangaluru",
+       "start_km": 295,
+       "end_km": 352,
+       "distance_km": 57,
+       "drive_min": 62,
+       "consumption_factor": 1.0,
+       "traffic_level": 0.5
+      }
+     ]
+    },
+    "unknown": [
+     "traffic_level: Sakleshpur to Uppinangady"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": 6,
+   "kind": "tool",
+   "name": "get_route",
+   "args": {
+    "origin": "Bengaluru",
+    "destination": "Mangaluru",
+    "depart_time": "2026-11-20T18:30"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "route_id": "blr-mlr-nh75",
+     "option": "NH75 via Hassan and Shiradi Ghat",
+     "distance_km": 352,
+     "depart_time": "2026-11-20T18:30:00",
+     "legs": [
+      {
+       "from": "Bengaluru",
+       "to": "Kunigal",
+       "start_km": 0,
+       "end_km": 70,
+       "distance_km": 70,
+       "drive_min": 60,
+       "consumption_factor": 1.0,
+       "traffic_level": 0.8
+      },
+      {
+       "from": "Kunigal",
+       "to": "Hassan",
+       "start_km": 70,
+       "end_km": 180,
+       "distance_km": 110,
+       "drive_min": 82,
+       "consumption_factor": 1.05,
+       "traffic_level": 0.2
+      },
+      {
+       "from": "Hassan",
+       "to": "Sakleshpur",
+       "start_km": 180,
+       "end_km": 220,
+       "distance_km": 40,
+       "drive_min": 40,
+       "consumption_factor": 1.0,
+       "traffic_level": 0.2
+      },
+      {
+       "from": "Sakleshpur",
+       "to": "Uppinangady",
+       "start_km": 220,
+       "end_km": 295,
+       "distance_km": 75,
+       "drive_min": 112,
+       "consumption_factor": 1.25,
+       "traffic_level": null
+      },
+      {
+       "from": "Uppinangady",
+       "to": "Mangaluru",
+       "start_km": 295,
+       "end_km": 352,
+       "distance_km": 57,
+       "drive_min": 62,
+       "consumption_factor": 1.0,
+       "traffic_level": 0.5
+      }
+     ]
+    },
+    "unknown": [
+     "traffic_level: Sakleshpur to Uppinangady"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": 7,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "plan_stops",
+     "args": {
+      "mode": "fastest"
+     }
+    }
+   ]
+  },
+  {
+   "step": 8,
+   "kind": "core",
+   "name": "plan_stops",
+   "result": {
+    "ok": true,
+    "data": {
+     "mode": "fastest",
+     "legs": [
+      {
+       "from": "Bengaluru",
+       "to": "Kunigal",
+       "distance_km": 70,
+       "drive_min": 60,
+       "traffic_level": 0.8,
+       "reserve_pct": 23.0,
+       "traffic_known": true
+      },
+      {
+       "from": "Kunigal",
+       "to": "Hassan",
+       "distance_km": 110,
+       "drive_min": 82,
+       "traffic_level": 0.2,
+       "reserve_pct": 17.0,
+       "traffic_known": true
+      },
+      {
+       "from": "Hassan",
+       "to": "Sakleshpur",
+       "distance_km": 40,
+       "drive_min": 40,
+       "traffic_level": 0.2,
+       "reserve_pct": 17.0,
+       "traffic_known": true
+      },
+      {
+       "from": "Sakleshpur",
+       "to": "Uppinangady",
+       "distance_km": 75,
+       "drive_min": 112,
+       "traffic_level": null,
+       "reserve_pct": 25.0,
+       "traffic_known": false
+      },
+      {
+       "from": "Uppinangady",
+       "to": "Mangaluru",
+       "distance_km": 57,
+       "drive_min": 62,
+       "traffic_level": 0.5,
+       "reserve_pct": 20.0,
+       "traffic_known": true
+      }
+     ],
+     "stops": [
+      {
+       "index": 0,
+       "primary": {
+        "charger_id": "C06",
+        "name": "Hassan City Fast Charge",
+        "km": 182,
+        "power_kw": 60
+       },
+       "plan_b": {
+        "charger_id": "C04",
+        "name": "Channarayapatna Food Court",
+        "km": 140,
+        "power_kw": 60,
+        "arrival_pct": 37.4
+       },
+       "plan_b_note": null,
+       "arrival_time": "2026-11-20T20:54",
+       "arrival_pct": 21.3,
+       "target_pct": 80,
+       "charge_min": 31,
+       "reserve_pct": 17.0,
+       "traffic_known": true
+      },
+      {
+       "index": 1,
+       "primary": {
+        "charger_id": "C11",
+        "name": "Bantwal Highway Hub",
+        "km": 325,
+        "power_kw": 50
+       },
+       "plan_b": {
+        "charger_id": "C10",
+        "name": "Uppinangady Town Charger",
+        "km": 296,
+        "power_kw": 60,
+        "arrival_pct": 31.4
+       },
+       "plan_b_note": null,
+       "arrival_time": "2026-11-21T00:27",
+       "arrival_pct": 20.8,
+       "target_pct": 80,
+       "charge_min": 37,
+       "reserve_pct": 20.0,
+       "traffic_known": true
+      }
+     ],
+     "arrival_time": "2026-11-21T01:34",
+     "arrival_pct": 70.1
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 9,
+   "kind": "tool",
+   "name": "plan_stops",
+   "args": {
+    "mode": "fastest"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "mode": "fastest",
+     "arrival_time": "2026-11-21T01:34",
+     "arrival_pct": 70.1,
+     "stops": [
+      {
+       "index": 0,
+       "primary": "C06",
+       "plan_b": "C04",
+       "arrival_time": "2026-11-20T20:54",
+       "arrival_pct": 21.3,
+       "reserve_pct": 17.0
+      },
+      {
+       "index": 1,
+       "primary": "C11",
+       "plan_b": "C10",
+       "arrival_time": "2026-11-21T00:27",
+       "arrival_pct": 20.8,
+       "reserve_pct": 20.0
+      }
+     ]
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 10,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "get_charger_status",
+     "args": {
+      "charger_id": "C06"
+     }
+    }
+   ]
+  },
+  {
+   "step": 11,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C06",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 12,
+   "kind": "tool",
+   "name": "get_charger_status",
+   "args": {
+    "charger_id": "C06"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C06",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 13,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "get_charger_status",
+     "args": {
+      "charger_id": "C04"
+     }
+    }
+   ]
+  },
+  {
+   "step": 14,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 15,
+   "kind": "tool",
+   "name": "get_charger_status",
+   "args": {
+    "charger_id": "C04"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 16,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "get_charger_status",
+     "args": {
+      "charger_id": "C11"
+     }
+    }
+   ]
+  },
+  {
+   "step": 17,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C11",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 18,
+   "kind": "tool",
+   "name": "get_charger_status",
+   "args": {
+    "charger_id": "C11"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C11",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 19,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "get_charger_status",
+     "args": {
+      "charger_id": "C10"
+     }
+    }
+   ]
+  },
+  {
+   "step": 20,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C10",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 21,
+   "kind": "tool",
+   "name": "get_charger_status",
+   "args": {
+    "charger_id": "C10"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C10",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 22,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "score_reliability",
+     "args": {
+      "charger_id": "C06"
+     }
+    }
+   ]
+  },
+  {
+   "step": 23,
+   "kind": "core",
+   "name": "reviews",
+   "result": {
+    "ok": true,
+    "data": [
+     {
+      "rating": 4,
+      "days_ago": 2
+     },
+     {
+      "rating": 4,
+      "days_ago": 25
+     }
+    ],
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 24,
+   "kind": "core",
+   "name": "score_reliability",
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 93,
+     "reasons": [
+      "simulated status is available",
+      "2 recent review(s), average 4.0 of 5"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 25,
+   "kind": "tool",
+   "name": "score_reliability",
+   "args": {
+    "charger_id": "C06"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 93,
+     "reasons": [
+      "simulated status is available",
+      "2 recent review(s), average 4.0 of 5"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 26,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "score_night_confidence",
+     "args": {
+      "stop_index": 0
+     }
+    }
+   ]
+  },
+  {
+   "step": 27,
+   "kind": "core",
+   "name": "place_data",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C06",
+     "shops": [
+      {
+       "name": "Cafe",
+       "open": 7,
+       "close": 23
+      }
+     ],
+     "hospital_km": 2,
+     "police_km": 2,
+     "isolated": false
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 28,
+   "kind": "core",
+   "name": "score_night_confidence",
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 85,
+     "reasons": [
+      "open at arrival: Cafe",
+      "hospital 2 km away",
+      "police station 2 km away"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 29,
+   "kind": "tool",
+   "name": "score_night_confidence",
+   "args": {
+    "stop_index": 0
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 85,
+     "reasons": [
+      "open at arrival: Cafe",
+      "hospital 2 km away",
+      "police station 2 km away"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 30,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "score_reliability",
+     "args": {
+      "charger_id": "C11"
+     }
+    }
+   ]
+  },
+  {
+   "step": 31,
+   "kind": "core",
+   "name": "reviews",
+   "result": {
+    "ok": true,
+    "data": [
+     {
+      "rating": 5,
+      "days_ago": 14
+     },
+     {
+      "rating": 4,
+      "days_ago": 33
+     }
+    ],
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 32,
+   "kind": "core",
+   "name": "score_reliability",
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 97,
+     "reasons": [
+      "simulated status is available",
+      "2 recent review(s), average 4.5 of 5"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 33,
+   "kind": "tool",
+   "name": "score_reliability",
+   "args": {
+    "charger_id": "C11"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 97,
+     "reasons": [
+      "simulated status is available",
+      "2 recent review(s), average 4.5 of 5"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 34,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "score_night_confidence",
+     "args": {
+      "stop_index": 1
+     }
+    }
+   ]
+  },
+  {
+   "step": 35,
+   "kind": "core",
+   "name": "place_data",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C11",
+     "shops": [
+      {
+       "name": "Highway hub cafe",
+       "open": 6,
+       "close": 23
+      }
+     ],
+     "hospital_km": 7,
+     "police_km": 6,
+     "isolated": false
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 36,
+   "kind": "core",
+   "name": "score_night_confidence",
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 60,
+     "reasons": [
+      "no shops open at arrival",
+      "hospital 7 km away",
+      "police station 6 km away"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 37,
+   "kind": "tool",
+   "name": "score_night_confidence",
+   "args": {
+    "stop_index": 1
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 60,
+     "reasons": [
+      "no shops open at arrival",
+      "hospital 7 km away",
+      "police station 6 km away"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 38,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "check_plan",
+     "args": {}
+    }
+   ]
+  },
+  {
+   "step": 39,
+   "kind": "tool",
+   "name": "check_plan",
+   "args": {},
+   "result": {
+    "passed": true,
+    "triggers": []
+   }
+  },
+  {
+   "step": 40,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "finish",
+     "args": {
+      "summary": "Plan ready: C06 at 20:54, C11 at 00:27; arrive 01:34 with 70.1% charge. Each score lists its reasons."
+     }
+    }
+   ]
+  },
+  {
+   "step": 41,
+   "kind": "finish",
+   "summary": "Plan ready: C06 at 20:54, C11 at 00:27; arrive 01:34 with 70.1% charge. Each score lists its reasons."
+  },
+  {
+   "step": 42,
+   "kind": "tool",
+   "name": "finish",
+   "args": {
+    "summary": "Plan ready: C06 at 20:54, C11 at 00:27; arrive 01:34 with 70.1% charge. Each score lists its reasons."
+   },
+   "result": {
+    "ok": true
+   }
+  },
+  {
+   "step": 43,
+   "kind": "drive_start",
+   "scenario": {
+    "name": "Hassan charger goes offline mid-drive",
+    "inputs": {
+     "car": "Tata Nexon EV 45",
+     "battery_pct": 90,
+     "origin": "Bengaluru",
+     "destination": "Mangaluru",
+     "depart_time": "2026-11-20T18:30"
+    },
+    "step_km": 25,
+    "events": [
+     {
+      "at_km": 110,
+      "type": "charger_offline",
+      "charger_id": "C06",
+      "note": "Hassan City Fast Charge reports a fault"
+     }
+    ]
+   }
+  },
+  {
+   "step": 44,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C06",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 45,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 46,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C11",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 47,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C10",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 48,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 68.68,
+     "minutes": 144.0
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 49,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 17.0,
+     "traffic_known": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 50,
+   "kind": "drive_check",
+   "km": 0,
+   "predicted_pct": 21.3,
+   "reserve_pct": 17.0,
+   "triggers": []
+  },
+  {
+   "step": 51,
+   "kind": "drive_step",
+   "n": 1
+  },
+  {
+   "step": 52,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 9.16,
+     "minutes": 21.4
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 53,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C06",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 54,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 55,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C11",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 56,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C10",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 57,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 59.52,
+     "minutes": 122.6
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 58,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 17.0,
+     "traffic_known": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 59,
+   "kind": "drive_check",
+   "km": 25,
+   "predicted_pct": 21.3,
+   "reserve_pct": 17.0,
+   "triggers": []
+  },
+  {
+   "step": 60,
+   "kind": "drive_step",
+   "n": 2
+  },
+  {
+   "step": 61,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 9.16,
+     "minutes": 21.4
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 62,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C06",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 63,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 64,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C11",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 65,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C10",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 66,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 50.37,
+     "minutes": 101.1
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 67,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 17.0,
+     "traffic_known": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 68,
+   "kind": "drive_check",
+   "km": 50,
+   "predicted_pct": 21.2,
+   "reserve_pct": 17.0,
+   "triggers": []
+  },
+  {
+   "step": 69,
+   "kind": "drive_step",
+   "n": 3
+  },
+  {
+   "step": 70,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 9.25,
+     "minutes": 20.9
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 71,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C06",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 72,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 73,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C11",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 74,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C10",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 75,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 41.12,
+     "minutes": 80.3
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 76,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 17.0,
+     "traffic_known": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 77,
+   "kind": "drive_check",
+   "km": 75,
+   "predicted_pct": 21.2,
+   "reserve_pct": 17.0,
+   "triggers": []
+  },
+  {
+   "step": 78,
+   "kind": "drive_step",
+   "n": 4
+  },
+  {
+   "step": 79,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 9.62,
+     "minutes": 18.6
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 80,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C06",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 81,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 82,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C11",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 83,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C10",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 84,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 31.5,
+     "minutes": 61.6
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 85,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 17.0,
+     "traffic_known": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 86,
+   "kind": "drive_check",
+   "km": 100,
+   "predicted_pct": 21.2,
+   "reserve_pct": 17.0,
+   "triggers": []
+  },
+  {
+   "step": 87,
+   "kind": "drive_step",
+   "n": 5
+  },
+  {
+   "step": 88,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 3.85,
+     "minutes": 7.5
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 89,
+   "kind": "core",
+   "name": "apply_event",
+   "result": {
+    "ok": true,
+    "data": {
+     "applied": "charger_offline"
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 90,
+   "kind": "drive_event",
+   "event": {
+    "at_km": 110,
+    "type": "charger_offline",
+    "charger_id": "C06",
+    "note": "Hassan City Fast Charge reports a fault",
+    "id": 0,
+    "km": 110,
+    "time": "2026-11-20T19:57"
+   }
+  },
+  {
+   "step": 91,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C06",
+     "status": "offline",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 92,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 93,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C11",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 94,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C10",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 95,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 27.66,
+     "minutes": 54.2
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 96,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 17.0,
+     "traffic_known": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 97,
+   "kind": "drive_check",
+   "km": 110,
+   "predicted_pct": 21.2,
+   "reserve_pct": 17.0,
+   "triggers": [
+    {
+     "type": "charger_offline",
+     "stop_index": 0,
+     "charger_id": "C06",
+     "detail": "Hassan City Fast Charge is offline",
+     "plan_b": "C04"
+    }
+   ]
+  },
+  {
+   "step": 98,
+   "kind": "wake",
+   "message": "Drive update at km 110, 19:57, charge 48.9%. The re-check of the remaining stops found 1 trigger(s): Hassan City Fast Charge is offline. Deal with them as in step 4, then check the new stops and finish. DATA: {\"position_km\": 110, \"time\": \"2026-11-20T19:57\", \"charge_pct\": 48.9, \"plan\": {\"mode\": \"fastest\", \"arrival_time\": \"2026-11-21T01:34\", \"arrival_pct\": 70.1, \"stops\": [{\"index\": 0, \"primary\": \"C06\", \"plan_b\": \"C04\", \"arrival_time\": \"2026-11-20T20:54\", \"arrival_pct\": 21.3, \"reserve_pct\": 17.0}, {\"index\": 1, \"primary\": \"C11\", \"plan_b\": \"C10\", \"arrival_time\": \"2026-11-21T00:27\", \"arrival_pct\": 20.8, \"reserve_pct\": 20.0}]}, \"status\": {\"C06\": \"offline\", \"C04\": \"available\", \"C11\": \"available\", \"C10\": \"available\"}, \"triggers\": [{\"type\": \"charger_offline\", \"stop_index\": 0, \"charger_id\": \"C06\", \"detail\": \"Hassan City Fast Charge is offline\", \"plan_b\": \"C04\"}]}",
+   "triggers": [
+    {
+     "type": "charger_offline",
+     "stop_index": 0,
+     "charger_id": "C06",
+     "detail": "Hassan City Fast Charge is offline",
+     "plan_b": "C04"
+    }
+   ]
+  },
+  {
+   "step": 99,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "propose_plan_b",
+     "args": {
+      "stop_index": 0,
+      "reason": "Hassan City Fast Charge is offline"
+     }
+    }
+   ]
+  },
+  {
+   "step": 100,
+   "kind": "core",
+   "name": "plan_stops",
+   "result": {
+    "ok": true,
+    "data": {
+     "mode": "fastest",
+     "legs": [
+      {
+       "from": "Bengaluru",
+       "to": "Kunigal",
+       "distance_km": 70,
+       "drive_min": 60,
+       "traffic_level": 0.8,
+       "reserve_pct": 23.0,
+       "traffic_known": true
+      },
+      {
+       "from": "Kunigal",
+       "to": "Hassan",
+       "distance_km": 110,
+       "drive_min": 82,
+       "traffic_level": 0.2,
+       "reserve_pct": 17.0,
+       "traffic_known": true
+      },
+      {
+       "from": "Hassan",
+       "to": "Sakleshpur",
+       "distance_km": 40,
+       "drive_min": 40,
+       "traffic_level": 0.2,
+       "reserve_pct": 17.0,
+       "traffic_known": true
+      },
+      {
+       "from": "Sakleshpur",
+       "to": "Uppinangady",
+       "distance_km": 75,
+       "drive_min": 112,
+       "traffic_level": null,
+       "reserve_pct": 25.0,
+       "traffic_known": false
+      },
+      {
+       "from": "Uppinangady",
+       "to": "Mangaluru",
+       "distance_km": 57,
+       "drive_min": 62,
+       "traffic_level": 0.5,
+       "reserve_pct": 20.0,
+       "traffic_known": true
+      }
+     ],
+     "stops": [
+      {
+       "index": 0,
+       "primary": {
+        "charger_id": "C04",
+        "name": "Channarayapatna Food Court",
+        "km": 140,
+        "power_kw": 60
+       },
+       "plan_b": {
+        "charger_id": "C05",
+        "name": "Hirisave Fuel Station",
+        "km": 120,
+        "power_kw": 25,
+        "arrival_pct": 45.1
+       },
+       "plan_b_note": null,
+       "arrival_time": "2026-11-20T20:19",
+       "arrival_pct": 37.4,
+       "target_pct": 80,
+       "charge_min": 22,
+       "reserve_pct": 17.0,
+       "traffic_known": true
+      },
+      {
+       "index": 1,
+       "primary": {
+        "charger_id": "C09",
+        "name": "Gundya Forest Checkpost",
+        "km": 262,
+        "power_kw": 30
+       },
+       "plan_b": {
+        "charger_id": "C08",
+        "name": "Sakleshpur Hill Stop",
+        "km": 222,
+        "power_kw": 50,
+        "arrival_pct": 49.0
+       },
+       "plan_b_note": null,
+       "arrival_time": "2026-11-20T22:53",
+       "arrival_pct": 30.7,
+       "target_pct": 80,
+       "charge_min": 52,
+       "reserve_pct": 25.0,
+       "traffic_known": false
+      }
+     ],
+     "arrival_time": "2026-11-21T01:37",
+     "arrival_pct": 44.0
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 101,
+   "kind": "tool",
+   "name": "propose_plan_b",
+   "args": {
+    "stop_index": 0,
+    "reason": "Hassan City Fast Charge is offline"
+   },
+   "result": {
+    "error": "bad arguments: Agent._log() got multiple values for argument 'kind'"
+   }
+  },
+  {
+   "step": 102,
+   "kind": "decision",
+   "approval_id": "apr-1",
+   "decision": "approve"
+  },
+  {
+   "step": 103,
+   "kind": "tool_result",
+   "name": "propose_plan_b",
+   "result": {
+    "decision": "approved",
+    "plan": {
+     "mode": "fastest",
+     "arrival_time": "2026-11-21T01:37",
+     "arrival_pct": 44.0,
+     "stops": [
+      {
+       "index": 0,
+       "primary": "C04",
+       "plan_b": "C05",
+       "arrival_time": "2026-11-20T20:19",
+       "arrival_pct": 37.4,
+       "reserve_pct": 17.0
+      },
+      {
+       "index": 1,
+       "primary": "C09",
+       "plan_b": "C08",
+       "arrival_time": "2026-11-20T22:53",
+       "arrival_pct": 30.7,
+       "reserve_pct": 25.0
+      }
+     ]
+    },
+    "next": "check the status and scores of the new stops, then check_plan"
+   }
+  },
+  {
+   "step": 104,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "get_charger_status",
+     "args": {
+      "charger_id": "C04"
+     }
+    }
+   ]
+  },
+  {
+   "step": 105,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 106,
+   "kind": "tool",
+   "name": "get_charger_status",
+   "args": {
+    "charger_id": "C04"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 107,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "get_charger_status",
+     "args": {
+      "charger_id": "C05"
+     }
+    }
+   ]
+  },
+  {
+   "step": 108,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C05",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 109,
+   "kind": "tool",
+   "name": "get_charger_status",
+   "args": {
+    "charger_id": "C05"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C05",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 110,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "get_charger_status",
+     "args": {
+      "charger_id": "C09"
+     }
+    }
+   ]
+  },
+  {
+   "step": 111,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C09",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 112,
+   "kind": "tool",
+   "name": "get_charger_status",
+   "args": {
+    "charger_id": "C09"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C09",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 113,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "get_charger_status",
+     "args": {
+      "charger_id": "C08"
+     }
+    }
+   ]
+  },
+  {
+   "step": 114,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C08",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 115,
+   "kind": "tool",
+   "name": "get_charger_status",
+   "args": {
+    "charger_id": "C08"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C08",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 116,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "score_reliability",
+     "args": {
+      "charger_id": "C04"
+     }
+    }
+   ]
+  },
+  {
+   "step": 117,
+   "kind": "core",
+   "name": "reviews",
+   "result": {
+    "ok": true,
+    "data": [
+     {
+      "rating": 5,
+      "days_ago": 3
+     },
+     {
+      "rating": 4,
+      "days_ago": 12
+     },
+     {
+      "rating": 4,
+      "days_ago": 50
+     }
+    ],
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 118,
+   "kind": "core",
+   "name": "score_reliability",
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 96,
+     "reasons": [
+      "simulated status is available",
+      "3 recent review(s), average 4.3 of 5"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 119,
+   "kind": "tool",
+   "name": "score_reliability",
+   "args": {
+    "charger_id": "C04"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 96,
+     "reasons": [
+      "simulated status is available",
+      "3 recent review(s), average 4.3 of 5"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 120,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "score_night_confidence",
+     "args": {
+      "stop_index": 0
+     }
+    }
+   ]
+  },
+  {
+   "step": 121,
+   "kind": "core",
+   "name": "place_data",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "shops": [
+      {
+       "name": "Food court",
+       "open": 0,
+       "close": 24
+      },
+      {
+       "name": "Pharmacy",
+       "open": 8,
+       "close": 22
+      }
+     ],
+     "hospital_km": 3,
+     "police_km": 2,
+     "isolated": false
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 122,
+   "kind": "core",
+   "name": "score_night_confidence",
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 85,
+     "reasons": [
+      "open at arrival: Food court, Pharmacy",
+      "hospital 3 km away",
+      "police station 2 km away"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 123,
+   "kind": "tool",
+   "name": "score_night_confidence",
+   "args": {
+    "stop_index": 0
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 85,
+     "reasons": [
+      "open at arrival: Food court, Pharmacy",
+      "hospital 3 km away",
+      "police station 2 km away"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 124,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "score_reliability",
+     "args": {
+      "charger_id": "C09"
+     }
+    }
+   ]
+  },
+  {
+   "step": 125,
+   "kind": "core",
+   "name": "reviews",
+   "result": {
+    "ok": true,
+    "data": [
+     {
+      "rating": 2,
+      "days_ago": 200
+     }
+    ],
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 126,
+   "kind": "core",
+   "name": "score_reliability",
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 85,
+     "reasons": [
+      "simulated status is available"
+     ],
+     "unknowns": [
+      "recent reviews"
+     ]
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 127,
+   "kind": "tool",
+   "name": "score_reliability",
+   "args": {
+    "charger_id": "C09"
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 85,
+     "reasons": [
+      "simulated status is available"
+     ],
+     "unknowns": [
+      "recent reviews"
+     ]
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 128,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "score_night_confidence",
+     "args": {
+      "stop_index": 1
+     }
+    }
+   ]
+  },
+  {
+   "step": 129,
+   "kind": "core",
+   "name": "place_data",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C09",
+     "shops": [],
+     "hospital_km": 30,
+     "police_km": 1,
+     "isolated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 130,
+   "kind": "core",
+   "name": "score_night_confidence",
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 25,
+     "reasons": [
+      "no shops open at arrival",
+      "hospital 30 km away",
+      "police station 1 km away",
+      "isolated stretch"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 131,
+   "kind": "tool",
+   "name": "score_night_confidence",
+   "args": {
+    "stop_index": 1
+   },
+   "result": {
+    "ok": true,
+    "data": {
+     "value": 25,
+     "reasons": [
+      "no shops open at arrival",
+      "hospital 30 km away",
+      "police station 1 km away",
+      "isolated stretch"
+     ],
+     "unknowns": []
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 132,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "check_plan",
+     "args": {}
+    }
+   ]
+  },
+  {
+   "step": 133,
+   "kind": "tool",
+   "name": "check_plan",
+   "args": {},
+   "result": {
+    "passed": true,
+    "triggers": []
+   }
+  },
+  {
+   "step": 134,
+   "kind": "model",
+   "text": null,
+   "calls": [
+    {
+     "name": "finish",
+     "args": {
+      "summary": "Plan ready: C04 at 20:19, C09 at 22:53; arrive 01:37 with 44.0% charge. Each score lists its reasons."
+     }
+    }
+   ]
+  },
+  {
+   "step": 135,
+   "kind": "finish",
+   "summary": "Plan ready: C04 at 20:19, C09 at 22:53; arrive 01:37 with 44.0% charge. Each score lists its reasons."
+  },
+  {
+   "step": 136,
+   "kind": "tool",
+   "name": "finish",
+   "args": {
+    "summary": "Plan ready: C04 at 20:19, C09 at 22:53; arrive 01:37 with 44.0% charge. Each score lists its reasons."
+   },
+   "result": {
+    "ok": true
+   }
+  },
+  {
+   "step": 137,
+   "kind": "drive_step",
+   "n": 6
+  },
+  {
+   "step": 138,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 9.62,
+     "minutes": 18.6
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 139,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 140,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C05",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 141,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C09",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 142,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C08",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 143,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 1.92,
+     "minutes": 3.7
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 144,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 17.0,
+     "traffic_known": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 145,
+   "kind": "drive_check",
+   "km": 135,
+   "predicted_pct": 37.4,
+   "reserve_pct": 17.0,
+   "triggers": []
+  },
+  {
+   "step": 146,
+   "kind": "drive_step",
+   "n": 7
+  },
+  {
+   "step": 147,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 1.92,
+     "minutes": 3.7
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 148,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C04",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 149,
+   "kind": "core",
+   "name": "charge_minutes",
+   "result": {
+    "ok": true,
+    "data": 22,
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 150,
+   "kind": "drive_event",
+   "event": {
+    "type": "charged",
+    "charger_id": "C04",
+    "minutes": 22,
+    "to_pct": 80,
+    "km": 140,
+    "time": "2026-11-20T20:40"
+   }
+  },
+  {
+   "step": 151,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C09",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 152,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C08",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 153,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 49.27,
+     "minutes": 132.5
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 154,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 25.0,
+     "traffic_known": false
+    },
+    "unknown": [
+     "traffic_level"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": 155,
+   "kind": "drive_check",
+   "km": 140,
+   "predicted_pct": 30.7,
+   "reserve_pct": 25.0,
+   "triggers": []
+  },
+  {
+   "step": 156,
+   "kind": "drive_step",
+   "n": 8
+  },
+  {
+   "step": 157,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 9.62,
+     "minutes": 18.6
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 158,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C09",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 159,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C08",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 160,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 39.65,
+     "minutes": 113.9
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 161,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 25.0,
+     "traffic_known": false
+    },
+    "unknown": [
+     "traffic_level"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": 162,
+   "kind": "drive_check",
+   "km": 165,
+   "predicted_pct": 30.8,
+   "reserve_pct": 25.0,
+   "triggers": []
+  },
+  {
+   "step": 163,
+   "kind": "drive_step",
+   "n": 9
+  },
+  {
+   "step": 164,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 9.43,
+     "minutes": 21.2
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 165,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C09",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 166,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C08",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 167,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 30.22,
+     "minutes": 92.7
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 168,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 15.0,
+     "traffic_known": false
+    },
+    "unknown": [
+     "traffic_level"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": 169,
+   "kind": "drive_check",
+   "km": 190,
+   "predicted_pct": 30.8,
+   "reserve_pct": 15.0,
+   "triggers": []
+  },
+  {
+   "step": 170,
+   "kind": "drive_step",
+   "n": 10
+  },
+  {
+   "step": 171,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 9.16,
+     "minutes": 25.0
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 172,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C09",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 173,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C08",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 174,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 21.06,
+     "minutes": 67.7
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 175,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 15.0,
+     "traffic_known": false
+    },
+    "unknown": [
+     "traffic_level"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": 176,
+   "kind": "drive_check",
+   "km": 215,
+   "predicted_pct": 30.7,
+   "reserve_pct": 15.0,
+   "triggers": []
+  },
+  {
+   "step": 177,
+   "kind": "drive_step",
+   "n": 11
+  },
+  {
+   "step": 178,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 10.99,
+     "minutes": 34.9
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 179,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C09",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 180,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C08",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 181,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 10.07,
+     "minutes": 32.9
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 182,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 15.0,
+     "traffic_known": false
+    },
+    "unknown": [
+     "traffic_level"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": 183,
+   "kind": "drive_check",
+   "km": 240,
+   "predicted_pct": 30.7,
+   "reserve_pct": 15.0,
+   "triggers": []
+  },
+  {
+   "step": 184,
+   "kind": "drive_step",
+   "n": 12
+  },
+  {
+   "step": 185,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 10.07,
+     "minutes": 32.9
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 186,
+   "kind": "core",
+   "name": "charger_status",
+   "result": {
+    "ok": true,
+    "data": {
+     "charger_id": "C09",
+     "status": "available",
+     "simulated": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 187,
+   "kind": "core",
+   "name": "charge_minutes",
+   "result": {
+    "ok": true,
+    "data": 52,
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 188,
+   "kind": "drive_event",
+   "event": {
+    "type": "charged",
+    "charger_id": "C09",
+    "minutes": 52,
+    "to_pct": 80,
+    "km": 262,
+    "time": "2026-11-20T23:42"
+   }
+  },
+  {
+   "step": 189,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 35.99,
+     "minutes": 111.3
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 190,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 20.0,
+     "traffic_known": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 191,
+   "kind": "drive_check",
+   "km": 262,
+   "predicted_pct": 44.0,
+   "reserve_pct": 20.0,
+   "triggers": []
+  },
+  {
+   "step": 192,
+   "kind": "drive_step",
+   "n": 13
+  },
+  {
+   "step": 193,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 11.45,
+     "minutes": 37.3
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 194,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 24.54,
+     "minutes": 73.9
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 195,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 20.0,
+     "traffic_known": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 196,
+   "kind": "drive_check",
+   "km": 287,
+   "predicted_pct": 44.0,
+   "reserve_pct": 20.0,
+   "triggers": []
+  },
+  {
+   "step": 197,
+   "kind": "drive_step",
+   "n": 14
+  },
+  {
+   "step": 198,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 9.89,
+     "minutes": 30.4
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 199,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 14.65,
+     "minutes": 43.5
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 200,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 20.0,
+     "traffic_known": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 201,
+   "kind": "drive_check",
+   "km": 312,
+   "predicted_pct": 44.0,
+   "reserve_pct": 20.0,
+   "triggers": []
+  },
+  {
+   "step": 202,
+   "kind": "drive_step",
+   "n": 15
+  },
+  {
+   "step": 203,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 9.16,
+     "minutes": 27.2
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 204,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 5.49,
+     "minutes": 16.3
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 205,
+   "kind": "core",
+   "name": "reserve_for",
+   "result": {
+    "ok": true,
+    "data": {
+     "reserve_pct": 20.0,
+     "traffic_known": true
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 206,
+   "kind": "drive_check",
+   "km": 337,
+   "predicted_pct": 43.9,
+   "reserve_pct": 20.0,
+   "triggers": []
+  },
+  {
+   "step": 207,
+   "kind": "drive_step",
+   "n": 16
+  },
+  {
+   "step": 208,
+   "kind": "core",
+   "name": "drive_segment",
+   "result": {
+    "ok": true,
+    "data": {
+     "pct_used": 5.49,
+     "minutes": 16.3
+    },
+    "unknown": [],
+    "error": null
+   }
+  },
+  {
+   "step": 209,
+   "kind": "drive_event",
+   "event": {
+    "type": "drive_end",
+    "note": "arrived at Mangaluru with 43.9% charge",
+    "km": 352,
+    "time": "2026-11-21T01:32"
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Accident delay, then high consumption on the ghat",
+  "inputs": {"car": "Mahindra BE 6 59", "battery_pct": 85, "origin": "Bengaluru", "destination": "Mangaluru",
+             "depart_time": "2026-11-20T08:00"},
+  "step_km": 25,
+  "events": [
+    {"at_km": 50, "type": "delay", "minutes": 50, "note": "accident near Kunigal"},
+    {"at_km": 150, "type": "high_consumption", "factor": 1.35, "note": "AC on and a headwind"},
+    {"at_km": 160, "type": "traffic_change", "leg_index": 2, "traffic_level": 1.0}
+  ]
+}

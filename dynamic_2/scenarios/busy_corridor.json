@@ -1,0 +1,12 @@
+{
+  "name": "Occupied charger, missing status, then Plan B also fails",
+  "inputs": {"car": "Tata Nexon EV 45", "battery_pct": 90, "origin": "Bengaluru", "destination": "Mangaluru",
+             "depart_time": "2026-11-21T20:00"},
+  "step_km": 25,
+  "events": [
+    {"at_km": 40, "type": "status_missing", "charger_id": "C11"},
+    {"at_km": 100, "type": "charger_offline", "charger_id": "C06"},
+    {"at_km": 100, "type": "charger_offline", "charger_id": "C04"},
+    {"at_km": 230, "type": "charger_occupied", "charger_id": "C10"}
+  ]
+}
